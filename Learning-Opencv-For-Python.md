@@ -16,7 +16,9 @@
 | 8 | Blurring, Sharpening, and outlining edges. | 0% |
 
 ### 3. Tracking Faces with Haar Cascades
-* Master calculation principle
-* Testing Haar Cascades Sample
-* Training Haar Cascades face detecting xml of my own 
+|No.|Item|Status|
+| :---: | :--- | :---: |
+| 9 | Master calculation principle | 0% |
+| 10 | Testing Haar Cascades Sample | 0% |
+| 11 | Training Haar Cascades face detecting xml of my own | 0% |
 
