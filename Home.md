@@ -1,4 +1,4 @@
 Welcome to the PythonProject wiki!
 
 * [Learning Opencv For Python](https://github.com/GeHongpeng/PythonProject/wiki/Learning-Opencv-For-Python)
-* [Crewler System Development](https://github.com/GeHongpeng/PythonProject/wiki/Crawler-System-Development)
+* ~~[Crewler System Development](https://github.com/GeHongpeng/PythonProject/wiki/Crawler-System-Development)~~
