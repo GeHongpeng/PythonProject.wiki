@@ -15,10 +15,10 @@
 | 4-1 | **Machine Learning** | K-Nearest Neighbour | 0% |
 | 4-2 | | Support Vector Machines (SVM) | 0% |
 | 4-3 | | K-Means Clustering | 0% |
-| 5-1 | **Image Processing in OpenCV** |  |  |
-| 6-1 | **Feature Detection and Description** |  |  |
-| 7-1 | **Video Analysis** |  |  |
-| 8-1 | **Camera Calibration and 3D Reconstruction** |  |  |
-| 9-1 | **Computational Photography** |  |  |
-| 10-1 | **Object Detection** |  |  |
-| 11-1 | **OpenCV-Python Bindings** |  |  |
+| 5 | **Image Processing in OpenCV** |  |  |
+| 6 | **Feature Detection and Description** |  |  |
+| 7 | **Video Analysis** |  |  |
+| 8 | **Camera Calibration and 3D Reconstruction** |  |  |
+| 9 | **Computational Photography** |  |  |
+| 10 | **Object Detection** |  |  |
+| 11 | **OpenCV-Python Bindings** |  |  |
