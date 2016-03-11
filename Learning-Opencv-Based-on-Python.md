@@ -12,11 +12,13 @@
 | 9 | **Tracking Faces with Haar Cascades** | Master calculation principle | OK |
 | 10 | | Testing Haar Cascades Sample | OK |
 | 11 | | Training Haar Cascades face detecting xml of my own | 20% |
+| 12 | **Machine Learning** | K-Nearest Neighbour | 0% |
+| 13 | | Support Vector Machines (SVM) | 0% |
+| 14 | | K-Means Clustering | 0% |
 |  | **Image Processing in OpenCV** |  |  |
 |  | **Feature Detection and Description** |  |  |
 |  | **Video Analysis** |  |  |
 |  | **Camera Calibration and 3D Reconstruction** |  |  |
-|  | **Machine Learning** |  |  |
 |  | **Computational Photography** |  |  |
 |  | **Object Detection** |  |  |
 |  | **OpenCV-Python Bindings** |  |  |
