@@ -1,3 +1,9 @@
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+
+- [x] ddd
+
 ## contents
 ### 1. Handling Files, Cameras, and GUIs
 |No.|Item|Status|
