@@ -1,5 +1,4 @@
 ## contents
-### 1. Handling Files, Cameras, and GUIs
 |No.|Chapter|Item|Status|
 | :---: | :--- | :--- | :---: |
 | 1 | **Handling Files, Cameras, and GUIs**| Images | OK |
