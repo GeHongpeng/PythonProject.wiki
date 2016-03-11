@@ -13,5 +13,6 @@
 
 ### 3. Tracking Faces with Haar Cascades
 * Master calculation principle
-* 
+* Testing Haar Cascades Sample
+* Training Haar Cascades face detecting xml of my own 
 
