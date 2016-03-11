@@ -18,7 +18,7 @@
 ### 3. Tracking Faces with Haar Cascades
 |No.|Item|Status|
 | :---: | :--- | :---: |
-| 9 | Master calculation principle | 0% |
-| 10 | Testing Haar Cascades Sample | 0% |
-| 11 | Training Haar Cascades face detecting xml of my own | 0% |
+| 9 | Master calculation principle | OK |
+| 10 | Testing Haar Cascades Sample | OK |
+| 11 | Training Haar Cascades face detecting xml of my own | 20% |
 
