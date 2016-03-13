@@ -9,7 +9,7 @@
 | 2-1 | **Tracking Faces with Haar Cascades** | Master calculation principle | 100% |
 | 2-2 | | Testing Haar Cascades Sample | 100% |
 | 2-3 | | Training Haar Cascades face detecting xml of my own | 20% |
-| 3-1 | **Machine Learning** | K-Nearest Neighbour | 0% |
+| 3-1 | **Machine Learning** | K-Nearest Neighbour | 50% |
 | 3-2 | | Support Vector Machines (SVM) | 0% |
 | 3-3 | | K-Means Clustering | 0% |
 | 4-1 | **Core Operations** | Basic Operations on Images | 0% |
